@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checker Table</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    td,
+    th {
+      border: 1px solid black;
+      padding: 15px;
+    }
+
+    .circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .black {
+      background: black;
+    }
+
+    .white {
+      background: white;
+      border: 2px solid black;
+    }
+
+    h2 {
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="index.html">Go Back</a>
+  <h2>Create a Table which looks like this 👇</h2>
+
+  <table>
+    <tr>
+      <td>Starting position:</td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle black"></span></td>
+    </tr>
+
+    <tr>
+      <td>Black moves ahead:</td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle black"></span></td>
+    </tr>
+
+    <tr>
+      <td>White jumps:</td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle white"></span></td>
+    </tr>
+
+    <tr>
+      <td>Black moves ahead:</td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle white"></span></td>
+    </tr>
+
+    <tr>
+      <td>Black jumps:</td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle black"></span></td>
+    </tr>
+
+    <tr>
+      <td>White moves ahead:</td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle white"></span></td>
+      <td><span class="circle black"></span></td>
+      <td><span class="circle black"></span></td>
+    </tr>
+  </table>
+
+</body>
+
+</html>

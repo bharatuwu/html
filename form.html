@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        div {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h2>Fill the form...</h2>
+        <form action="form.php">
+            Name:<input type="text" placeholder="Enter Your Full Name"><br>
+            Email:<input type="email" placeholder="Enter Your Mail ID"><br>
+            Password:<input type="password" placeholder="Enter Your Password"><br>
+            <h3>Gender:</h3>
+            <label for="male">
+                <input type="radio" value="male" name="class"> Male
+            </label>
+            <label for="female">
+                <input type="radio" value="female" name="class"> Female
+            </label><br><br>
+            <h3>Select any language:</h3><br>
+            <label for="english">
+                <input type="checkbox" value="english" name="language"> English
+            </label>
+            <label for="spanish"><br>
+                <input type="checkbox" value="spanish" name="language"> Spanish
+            </label>
+            <label for="arabic"><br>
+                <input type="checkbox" value="Arabic" name="language"> Arabic
+            </label><br>
+            <h3>Select the Subject:</h3>
+            <select name="subject">
+                <option value="default">Default</option>
+                <option value="front-end">Front-End</option>
+            </select>
+            <br><br>
+            <input value="submit" type="Submit">
+            <br>
+            <a href="index.html">Back to Main Page</a>
+
+
+        </form>
+    </div>
+
+</body>
+
+</html>
